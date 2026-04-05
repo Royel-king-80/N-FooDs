@@ -1,0 +1,24 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* যাতে ডানে-বামে এক্সট্রা সাদা অংশ বা স্ক্রল না আসে */
+}
+
+#root {
+  width: 100%;
+}
